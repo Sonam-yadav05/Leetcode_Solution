@@ -138,6 +138,7 @@
 | [0022-generate-parentheses](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0022-generate-parentheses) |
 | [0242-valid-anagram](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0383-ransom-note](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0387-first-unique-character-in-a-string) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0524-longest-word-in-dictionary-through-deleting) |
@@ -214,6 +215,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0232-implement-queue-using-stacks) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0303-range-sum-query-immutable) |
 ## Binary Search
 |  |
@@ -315,6 +317,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0450-delete-node-in-a-bst) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -351,6 +354,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0404-sum-of-left-leaves) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0501-find-mode-in-binary-search-tree) |
@@ -375,6 +379,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0322-coin-change](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0513-find-bottom-left-tree-value) |
@@ -407,6 +412,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0450-delete-node-in-a-bst) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0501-find-mode-in-binary-search-tree) |
