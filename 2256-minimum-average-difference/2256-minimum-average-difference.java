@@ -1,4 +1,3 @@
-
 class Solution {
     public int minimumAverageDifference(int[] nums) {
         long sum=0,l=0;
