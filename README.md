@@ -151,6 +151,7 @@
 | [1451-rearrange-words-in-a-sentence](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2262-total-appeal-of-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -162,6 +163,7 @@
 | [0912-sort-an-array](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1051-height-checker) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1451-rearrange-words-in-a-sentence) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3731-find-missing-elements) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Hash Table
@@ -183,6 +185,7 @@
 | [1748-sum-of-unique-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1748-sum-of-unique-elements) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2262-total-appeal-of-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3731-find-missing-elements) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -286,6 +289,7 @@
 | [0912-sort-an-array](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1051-height-checker) |
 | [1748-sum-of-unique-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1748-sum-of-unique-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Number Theory
 |  |
 | ------- |
@@ -559,6 +563,7 @@
 | ------- |
 | [0402-remove-k-digits](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0402-remove-k-digits) |
 | [0861-score-after-flipping-matrix](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0861-score-after-flipping-matrix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bubble Sort
 |  |
 | ------- |
