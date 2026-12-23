@@ -150,6 +150,7 @@
 | [0541-reverse-string-ii](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0541-reverse-string-ii) |
 | [1451-rearrange-words-in-a-sentence](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [2262-total-appeal-of-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -181,6 +182,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0930-binary-subarrays-with-sum) |
 | [1748-sum-of-unique-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1748-sum-of-unique-elements) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [2262-total-appeal-of-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [3731-find-missing-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3731-find-missing-elements) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -488,6 +490,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0918-maximum-sum-circular-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2262-total-appeal-of-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/4050-minimum-days-to-score-exactly-n-points) |
 ## Monotonic Queue
 |  |
