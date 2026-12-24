@@ -75,6 +75,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0042-trapping-rain-water) |
 | [0063-unique-paths-ii](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0064-minimum-path-sum) |
@@ -175,6 +176,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0037-sudoku-solver) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0138-copy-list-with-random-pointer) |
@@ -456,6 +458,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0037-sudoku-solver) |
 | [0063-unique-paths-ii](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0064-minimum-path-sum) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
@@ -467,6 +470,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0037-sudoku-solver) |
 | [0113-path-sum-ii](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -599,4 +603,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0319-bulb-switcher) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
