@@ -25,6 +25,7 @@
 | [0062-unique-paths](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0342-power-of-four) |
 | [0445-add-two-numbers-ii](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0509-fibonacci-number) |
@@ -594,4 +595,8 @@
 | ------- |
 | [0322-coin-change](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0518-coin-change-ii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
