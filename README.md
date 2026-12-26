@@ -129,6 +129,7 @@
 | [2256-minimum-average-difference](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2574-left-and-right-sum-differences) |
 | [3731-find-missing-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Two Pointers
 |  |
@@ -171,6 +172,7 @@
 | [1451-rearrange-words-in-a-sentence](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1451-rearrange-words-in-a-sentence) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Hash Table
 |  |
@@ -196,6 +198,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -282,6 +285,7 @@
 | ------- |
 | [0498-diagonal-traverse](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0498-diagonal-traverse) |
 | [0682-baseball-game](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0682-baseball-game) |
+| [3842-toggle-light-bulbs](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/3842-toggle-light-bulbs) |
 ## Bucket Sort
 |  |
 | ------- |
