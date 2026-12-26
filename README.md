@@ -125,6 +125,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [1991-find-the-middle-index-in-array](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1991-find-the-middle-index-in-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2256-minimum-average-difference](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2574-left-and-right-sum-differences) |
@@ -475,6 +476,7 @@
 | [0861-score-after-flipping-matrix](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0861-score-after-flipping-matrix) |
 | [0994-rotting-oranges](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0994-rotting-oranges) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Backtracking
 |  |
 | ------- |
@@ -517,6 +519,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/0918-maximum-sum-circular-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2262-total-appeal-of-a-string](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/2262-total-appeal-of-a-string) |
 | [4050-minimum-days-to-score-exactly-n-points](https://github.com/Sonam-yadav05/Leetcode_Solution/tree/master/4050-minimum-days-to-score-exactly-n-points) |
 ## Monotonic Queue
